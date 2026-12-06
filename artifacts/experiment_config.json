@@ -1,0 +1,10 @@
+{
+  "dataset": "IMDB",
+  "max_words": 12000,
+  "max_length": 200,
+  "d_model": 64,
+  "num_heads": 4,
+  "ff_dim": 128,
+  "gpu_available": false,
+  "gpu_memory_note": "NaN when no compatible GPU"
+}

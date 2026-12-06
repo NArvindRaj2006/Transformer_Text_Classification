@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1,Parameters,Training time (seconds),Peak GPU memory (MB)
+Transformer attention pooling,0.86292,0.8628729667440127,801602,64.85738709999714,
+Transformer masked mean,0.86212,0.8620667950800395,801537,64.04195140000229,
+CNN baseline,0.85244,0.8524229138791539,798913,10.597951300005661,
